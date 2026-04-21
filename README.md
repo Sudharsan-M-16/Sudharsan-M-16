@@ -7,10 +7,6 @@
 ---
 
 ## About me
-
-- 🔭 **Working on:** DevMemory — a local-first RAG-based debugging assistant (FastAPI + ChromaDB)
-- 👯 **Looking to collaborate on:** AI/ML projects, open-source
-- 💛 **Looking for help with:** SDE / AI-ML internship
 - 🌱 **Currently learning:** AI/ML, LLMs, system design, and DSA
 
 ---
