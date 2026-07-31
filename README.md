@@ -13,7 +13,7 @@
 
 ### 🧭 About me
 
-- 🎓 CSE undergrad (Class of 2028) at SASTRA, currently interning at **Ideassion Technology Solutions**
+- 🎓 CSE undergrad (Class of 2028) at SASTRA
 - 🛠️ Recently shipped **DizruptOS** (macOS-style enterprise workforce management platform) and **Talent Intelligence Hub** (AI-powered recruiting platform)
 - 📫 Reach me at **sudharsan16work@gmail.com**
 
