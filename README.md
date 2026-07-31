@@ -5,8 +5,7 @@
 **3rd-year CSE @ SASTRA Deemed University** · Building AI-powered systems · Seeking SDE / AI-ML internships
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudharsan16work@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srisudharsan-mukundan/)
 
 </div>
 
@@ -46,7 +45,6 @@
 **Tools**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
@@ -72,20 +70,11 @@ AI-powered recruiting platform built during my internship
 <tr>
 <td width="50%" valign="top">
 
-**🧠 DevMemory**
-Local-first RAG debugging assistant — 92.6% Precision@1 on 30 test cases
-`FastAPI` `ChromaDB` `sentence-transformers` `Ollama/Mistral` `React`
-
-</td>
-<td width="50%" valign="top">
-
 **📈 Stock Sentiment Dashboard**
 Real-time NLP sentiment analysis on 500+ headlines/day
 `Streamlit` `HuggingFace` `NLP`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **💳 ML Credit Scoring System**
@@ -93,6 +82,8 @@ Credit risk model achieving 0.87 AUC-ROC on 30K rows
 `Random Forest` `scikit-learn`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🕸️ MemoryMesh**
@@ -100,24 +91,16 @@ Distributed memory system for AI agents — Vector-Graph CRDT + Bayesian trust s
 `Python` `SHA-256` `Lamport Clocks`
 
 </td>
+<td width="50%" valign="top">
+
+</td>
 </tr>
 </table>
 
 ---
 
-### 📊 GitHub stats
-
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-*Currently exploring: LLM agents, RAG systems, and distributed AI architectures*
+*Currently exploring: LLM agents and distributed AI architectures*
 
 </div>
