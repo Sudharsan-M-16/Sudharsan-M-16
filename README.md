@@ -1,15 +1,15 @@
 # Srisudharsan Mukundan
 
-Computer Science undergraduate at SASTRA Deemed University. I build full-stack applications and applied ML systems, with projects in document retrieval, workforce planning, and model serving.
+Computer Science undergraduate at SASTRA Deemed University. I work on applied ML research and full-stack software, with a focus on evaluating how systems behave when their inputs change or the evidence is incomplete.
 
 **Open to software engineering and AI/ML internships.**  
 [LinkedIn](https://www.linkedin.com/in/srisudharsan-mukundan/) · [Email](mailto:sudharsan16work@gmail.com)
 
 ## Selected projects
 
-| Project | What I built |
+| Project | What it does |
 | --- | --- |
-| [FinDocs Agent](https://github.com/Sudharsan-M-16/findocs-agent) | A Python research assistant for SEC 10-K filings. It combines semantic and keyword search, checks claims against citations, and includes retrieval benchmarks. |
-| [DizruptOS](https://github.com/Sudharsan-M-16/DizruptOS) · [Demo](https://dizrupt-steel.vercel.app) | A desktop-style web app for workload planning. It brings capacity heatmaps, project tracking, and role-based access into one workspace. Built with Next.js, TypeScript, and Supabase. |
-| [Talent Intelligence Hub](https://github.com/Sudharsan-M-16/Talent-Intelligence-Hub) · [Demo](https://talent-intelligence-hub-web.vercel.app) | A recruiting workflow app with resume parsing, a drag-and-drop candidate pipeline, and structured scorecards. Built with React, TypeScript, and Supabase. |
-| [Credit Risk Scoring API](https://github.com/Sudharsan-M-16/ML-Creditscoring) | A FastAPI service that returns calibrated default-risk estimates, explains individual predictions with SHAP, and monitors input drift. |
+| [ProofLedger](https://github.com/Sudharsan-M-16/proofledger) | Answers questions about SEC filings by tracing each number to its source. Verifies the evidence, performs the calculation in Python, and abstains when it cannot support an answer. |
+| [MedShift](https://github.com/Sudharsan-M-16/MedShift) | Retrospective ML study of when a chest X-ray classifier should defer. Evaluates calibration and deferral on held-out NIH data and documents an exploratory external comparison. |
+| [DizruptOS](https://github.com/Sudharsan-M-16/DizruptOS) · [Demo](https://dizrupt-steel.vercel.app) | Desktop-style workforce planning app with capacity heatmaps, project tracking, and role-based access. Built with Next.js, TypeScript, and Supabase. |
+| [Credit Risk Scoring API](https://github.com/Sudharsan-M-16/ML-Creditscoring) | FastAPI service for credit default prediction with probability calibration, SHAP explanations, and drift monitoring. |
