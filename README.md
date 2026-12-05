@@ -1,106 +1,15 @@
-<div align="center">
+# Srisudharsan Mukundan
 
-# Hey, I'm Sudharsan 👋
+Computer Science undergraduate at SASTRA Deemed University. I build full-stack applications and applied ML systems, with projects in document retrieval, workforce planning, and model serving.
 
-**3rd-year CSE @ SASTRA Deemed University** · Building AI-powered systems · Seeking SDE / AI-ML internships
+**Open to software engineering and AI/ML internships.**  
+[LinkedIn](https://www.linkedin.com/in/srisudharsan-mukundan/) · [Email](mailto:sudharsan16work@gmail.com)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sudharsan16work@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srisudharsan-mukundan/)
+## Selected projects
 
-</div>
-
----
-
-### 🧭 About me
-
-- 🎓 CSE undergrad (Class of 2028) at SASTRA
-- 🛠️ Recently shipped **DizruptOS** (macOS-style enterprise workforce management platform) and **Talent Intelligence Hub** (AI-powered recruiting platform)
-- 📫 Reach me at **sudharsan16work@gmail.com**
-
----
-
-### 🧰 Tech stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Backend & APIs**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-025E8C?style=flat-square&logo=fastapi&logoColor=white)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-6E56CF?style=flat-square)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🖥️ DizruptOS**
-Enterprise workforce management platform built as a macOS-style web OS
-`React` `Node.js` `Supabase` `Claude/OpenAI API`
-
-</td>
-<td width="50%" valign="top">
-
-**🎯 Talent Intelligence Hub**
-AI-powered recruiting platform built during my internship
-`FastAPI` `Python` `LLM APIs`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**📈 Stock Sentiment Dashboard**
-Real-time NLP sentiment analysis on 500+ headlines/day
-`Streamlit` `HuggingFace` `NLP`
-
-</td>
-<td width="50%" valign="top">
-
-**💳 ML Credit Scoring System**
-Credit risk model achieving 0.87 AUC-ROC on 30K rows
-`Random Forest` `scikit-learn`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**🕸️ MemoryMesh**
-Distributed memory system for AI agents — Vector-Graph CRDT + Bayesian trust scoring
-`Python` `SHA-256` `Lamport Clocks`
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-*Currently exploring: LLM agents and distributed AI architectures*
-
-</div>
+| Project | What I built |
+| --- | --- |
+| [FinDocs Agent](https://github.com/Sudharsan-M-16/findocs-agent) | A Python research assistant for SEC 10-K filings. It combines semantic and keyword search, checks claims against citations, and includes retrieval benchmarks. |
+| [DizruptOS](https://github.com/Sudharsan-M-16/DizruptOS) · [Demo](https://dizrupt-steel.vercel.app) | A desktop-style web app for workload planning. It brings capacity heatmaps, project tracking, and role-based access into one workspace. Built with Next.js, TypeScript, and Supabase. |
+| [Talent Intelligence Hub](https://github.com/Sudharsan-M-16/Talent-Intelligence-Hub) · [Demo](https://talent-intelligence-hub-web.vercel.app) | A recruiting workflow app with resume parsing, a drag-and-drop candidate pipeline, and structured scorecards. Built with React, TypeScript, and Supabase. |
+| [Credit Risk Scoring API](https://github.com/Sudharsan-M-16/ML-Creditscoring) | A FastAPI service that returns calibrated default-risk estimates, explains individual predictions with SHAP, and monitors input drift. |
